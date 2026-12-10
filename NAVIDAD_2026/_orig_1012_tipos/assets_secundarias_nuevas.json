@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-12-10",
+ "commit_fotos": "53c00564ffa92a69b871b34989dcaad60b14237c",
+ "assets": {
+  "G8_elige": "1a4de2cd-ad70-4645-9541-e524f9f9aa3c",
+  "G1_tamano": "02d88d90-0276-4ae8-a43d-032b56e5a6a6",
+  "G2_lo_ves_antes": "c155a6a8-da80-4139-8b50-49ddc68546ba",
+  "G3_su_rincon": "71f2c395-298d-4198-a453-e9eaea643bad",
+  "G4_no_se_borra": "95ab7b0b-8655-4aba-a50a-002d4cdf8271",
+  "G5_bien_protegida": "79d33129-7252-4446-9f1a-c1b539568910",
+  "G6_resena": "eaa9a113-0d47-4e4d-88b2-55e8cb731bb7",
+  "G7_pasos": "b52bf657-705e-4014-bad7-67e06077d6b8",
+  "N8_elige": "390aa4b3-5fdf-44f1-bdb1-759e4be9a8f3",
+  "N1_tamano": "05c37db6-54ca-499a-9227-0cf2ea693234",
+  "N2_lo_ves_antes": "843e4b08-e99d-4f9d-804d-c9a97c4ccba3",
+  "N3_el_que_manda": "462b866c-eaf4-4d0a-9c99-365c07cf7ad5",
+  "N4_no_se_borra": "96ee7184-db9b-4a78-8fe4-1681d7581212",
+  "N5_bien_protegida": "180d24aa-44a0-4d08-a347-bc4beeb8c911",
+  "N6_resena": "2b487dc7-39eb-4091-b47e-98cada2f3b9e",
+  "N7_pasos": "60288008-5b2d-4893-a861-08c25f497ca9",
+  "S1_elige_v1012": "e459005b-3cee-487f-8559-74847ff7dc65",
+  "S2_tamano": "65a7cc61-4732-4454-9362-f9a2d9de733d",
+  "S3_lo_ves_antes": "7103e8ff-1577-4a36-9308-ccb4bdfa6203",
+  "S4_aventura": "21bece2f-a365-446f-947d-8a1a66a2f4a3",
+  "S5_no_se_borra": "27b18af1-c3bd-4fcd-a1a2-724c07e6a732",
+  "S6_bien_protegida": "28aac14c-6f7d-4aa0-9894-5bc965cb199b"
+ },
+ "fichas": "27 enviadas el 10-12 (ACCEPTED): gamer 11 (incl. PADRE), ganster 10 (incl. PADRE), retro 6. Mismo orden de huecos que antes (ver URLS_secundarias_antes.json). BICIS y OTRO no se tocan (ya tenian las suyas del 10-12)."
+}
