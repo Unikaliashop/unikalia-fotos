@@ -23,3 +23,4 @@ TZ_STH_AZUL https://m.media-amazon.com/images/I/41+l-wjdW1L.jpg
 TZ_STH_ROJO https://m.media-amazon.com/images/I/51LxCYf7dgL.jpg
 TZ_STH_BOSQUE https://m.media-amazon.com/images/I/41dseWtONJL.jpg
 TZ_STH_WALKIE https://m.media-amazon.com/images/I/41Ai1J+8scL.jpg
+Las de arriba son copias de 500 px. La principal anterior a tamaño completo está en el repo: NAVIDAD_2026/TZ_GMR|TZ_GNG|TZ_STH/<SKU o archivo>_MAIN.jpg (subidas el 03-12).
