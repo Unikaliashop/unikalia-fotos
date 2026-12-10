@@ -1,0 +1,40 @@
+{
+ "nota": "Secundarias de familia ANTES del cambio del 10-12 (letras dibujadas por la IA). Mismas imagenes en todos los hijos de cada familia. Orden de huecos por SKU en 'huecos'.",
+ "gamer": {
+  "G8_elige": "81sw+JbY05L",
+  "G1_tamano": "81SrwDKURLL",
+  "G2_lo_ves_antes": "81Pj5CwQ6bL",
+  "G3_su_rincon": "81t9ds-uZQL",
+  "G4_no_se_borra": "81l5hwl-S1L",
+  "G5_bien_protegida": "81kRSWqXy5L",
+  "G6_resena": "81bZqYOI6mL",
+  "G7_pasos": "71odBb7BNfL"
+ },
+ "ganster": {
+  "N8_elige": "81t6vYKcPsL",
+  "N1_tamano": "815n+cG1WnL",
+  "N2_lo_ves_antes": "81QDPIeY1WL",
+  "N3_el_que_manda": "815oNoBkHZL",
+  "N4_no_se_borra": "81ou+TJqdIL",
+  "N5_bien_protegida": "81JcrcxX6-L",
+  "N6_resena": "71QZJSkRANL",
+  "N7_pasos": "713pkCjf6vL"
+ },
+ "retro": {
+  "S1_elige": "71uWPwytj2L",
+  "S2_tamano": "818KW06i2oL",
+  "S4_aventura": "818QQvAI1eL",
+  "S3_lo_ves_antes": "810TSMoYKvL",
+  "S5_no_se_borra": "81pk+or+TzL",
+  "S6_bien_protegida": "81FjPVjU+8L"
+ },
+ "url": "https://m.media-amazon.com/images/I/<id>.jpg",
+ "huecos": {
+  "gamer (ATA_H, ATA_M, BUS_H, BUS_M, ROS_H, ROS_M, ESC, NOC, PADRE)": "G8 G1 G2 G3 G4 G5 G6 G7",
+  "gamer (PAR, FOT)": "G6 G8 G1 G2 G4 G5 G7",
+  "ganster (FICHA, TINTA, BUSCA, CLUB, CALLE, EL_BL, EL_CU)": "N8 N1 N2 N3 N4 N5 N6 N7",
+  "ganster (ELLA_BL, ELLA_CU)": "N8 N2 N4 N5 N6 N7",
+  "ganster (PADRE)": "N8 N1 N3",
+  "retro (OCHENTA, WALKIE, BOSQUE, ROJO, AMIGOS, AZUL)": "S1 S2 S4 S3 S5 S6"
+ }
+}
